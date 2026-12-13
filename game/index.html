@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Shoal — a dusk fishing day</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <section id="stage">
+    <canvas id="cv" width="880" height="720"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="overlay">
+      <h1>Lantern Shoal</h1>
+      <p class="sub">One dusk, one dock, eight kinds of fish.<br>
+      Cast far, watch the bobber, strike on the <b>!</b>, then reel without snapping the line.</p>
+      <button id="startBtn">Start fishing</button>
+      <p class="keys">Mouse aim &middot; hold &amp; release to cast &middot; click / Space to strike<br>
+      Hold to reel, ease off when tension runs red &middot; &larr; &rarr; move on the dock<br>
+      1 / 2 / 3 buy in the shop &middot; M mute &middot; R new day</p>
+    </div>
+  </section>
+  <aside id="side">
+    <h2>Lantern Shoal</h2>
+    <div class="stats">
+      <div><span>Catch</span><strong id="stCatch">0</strong></div>
+      <div><span>Coins</span><strong id="stCoins">0</strong></div>
+      <div><span>Dusk left</span><strong id="stTime">3:00</strong></div>
+      <div><span>Best fish</span><strong id="stBest">—</strong></div>
+    </div>
+    <div id="hint">Hold the mouse (or Space) to charge a cast, release to throw.</div>
+    <h3>Catch log</h3>
+    <ol id="log"><li class="empty">No fish yet — the shoal is waiting.</li></ol>
+    <h3>Dockside shop</h3>
+    <div id="shop"></div>
+    <p class="foot">Sell value is paid into coins the moment a fish lands.
+    Spend it on a longer rod, brighter lures and stronger line before dark.</p>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
